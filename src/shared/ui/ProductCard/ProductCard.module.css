@@ -1,0 +1,23 @@
+.card{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    font-size: 20px;
+    width: 200px;
+
+    
+    flex-wrap: wrap;
+
+   box-shadow:  0 14px 10px 0 rgba(0, 0, 0, 0.2);
+}
+
+img{
+    width: 200px;
+    height: 200px;
+}
+span{
+    color: rgb(255, 127, 127);
+}

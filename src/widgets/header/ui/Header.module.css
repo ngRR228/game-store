@@ -1,0 +1,12 @@
+.nav{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+
+    align-items: center;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+  color: inherit;
+}
